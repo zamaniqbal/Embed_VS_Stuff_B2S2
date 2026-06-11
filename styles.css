@@ -1,0 +1,17 @@
+div {
+  height: 400px;
+  width: 300px;
+  background-color: chocolate;
+  border-color: aqua;
+}
+
+#bot {
+  border-top: none;
+  border-bottom: solid;
+}
+
+.top {
+  border-top: solid;
+  border-bottom: dotted;
+  background-color: brown;
+}

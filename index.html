@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Embedding_B2S🎓</title>
+  </head>
+  <body>
+    <h1>Back to School 2</h1>
+    <fieldset>
+      <legend>Filter the view!</legend>
+      <input type="button" value="Oregon And Washington" id="onw" />
+      <input type="button" value="Clear Filter" id="clear" />
+      <input type="button" value="Undo" id="undo" />
+    </fieldset>
+    <script
+      type="module"
+      src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"
+    ></script>
+
+    <tableau-viz
+      id="tableauViz"
+      src="https://public.tableau.com/views/Superstore_embedded_800x800/Overview"
+      toolbar="bottom"
+      hide-tabs
+      height="85vh"
+      width="85vw"
+    >
+    </tableau-viz>
+    <script src="app.js"></script>
+  </body>
+</html>
