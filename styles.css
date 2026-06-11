@@ -1,17 +1,168 @@
-div {
-  height: 400px;
-  width: 300px;
-  background-color: chocolate;
-  border-color: aqua;
+@import url("https://fonts.googleapis.com/css2?family=Boogaloo&family=Fredoka+One&family=Permanent+Marker&family=Rubik+Glitch&display=swap");
+
+:root {
+  --hot-pink: #ff006e;
+  --electric-lime: #ccff00;
+  --screaming-orange: #ff4500;
+  --eye-sear-yellow: #ffe600;
+  --cursed-cyan: #00ffff;
+  --deep-purple: #6600cc;
+  --slime-green: #39ff14;
 }
 
-#bot {
-  border-top: none;
-  border-bottom: solid;
+* {
+  box-sizing: border-box;
 }
 
-.top {
-  border-top: solid;
-  border-bottom: dotted;
-  background-color: brown;
+body {
+  background-color: var(--deep-purple);
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 20px,
+      rgba(255, 0, 110, 0.15) 20px,
+      rgba(255, 0, 110, 0.15) 40px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 20px,
+      rgba(0, 255, 255, 0.1) 20px,
+      rgba(0, 255, 255, 0.1) 40px
+    );
+  font-family: "Boogaloo", cursive;
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+  color: var(--eye-sear-yellow);
+}
+
+h1 {
+  font-family: "Rubik Glitch", cursive;
+  font-size: 4rem;
+  text-align: center;
+  color: var(--electric-lime);
+  text-shadow:
+    4px 4px 0 var(--hot-pink),
+    -2px -2px 0 var(--cursed-cyan),
+    8px 8px 0 var(--screaming-orange);
+  letter-spacing: 6px;
+  margin: 0 0 24px 0;
+  transform: rotate(-2deg);
+  animation: wobble 3s ease-in-out infinite;
+}
+
+@keyframes wobble {
+  0%,
+  100% {
+    transform: rotate(-2deg) scale(1);
+  }
+  50% {
+    transform: rotate(2deg) scale(1.03);
+  }
+}
+
+fieldset {
+  font-family: "Fredoka One", cursive;
+  border: 5px dashed var(--hot-pink);
+  border-radius: 20px;
+  background-color: var(--eye-sear-yellow);
+  padding: 20px 30px;
+  margin-bottom: 24px;
+  max-width: 600px;
+  transform: rotate(1deg);
+  box-shadow:
+    6px 6px 0 var(--cursed-cyan),
+    12px 12px 0 var(--hot-pink);
+}
+
+legend {
+  font-family: "Permanent Marker", cursive;
+  font-size: 1.4rem;
+  color: var(--deep-purple);
+  background: var(--slime-green);
+  padding: 4px 16px;
+  border-radius: 30px;
+  border: 3px solid var(--screaming-orange);
+  transform: rotate(-3deg);
+  display: inline-block;
+  letter-spacing: 2px;
+}
+
+input[type="button"] {
+  font-family: "Fredoka One", cursive;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 22px;
+  margin: 8px 6px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition:
+    transform 0.1s,
+    box-shadow 0.1s;
+  position: relative;
+}
+
+input[type="button"]:active {
+  transform: translate(3px, 3px);
+  box-shadow: none !important;
+}
+
+#onw {
+  background-color: var(--screaming-orange);
+  color: var(--deep-purple);
+  border: 3px solid var(--deep-purple);
+  box-shadow: 4px 4px 0 var(--deep-purple);
+  transform: rotate(2deg);
+}
+
+#onw:hover {
+  background-color: var(--hot-pink);
+  color: var(--electric-lime);
+  transform: rotate(-2deg) scale(1.08);
+}
+
+#clear {
+  background-color: var(--cursed-cyan);
+  color: var(--deep-purple);
+  border: 3px solid var(--deep-purple);
+  box-shadow: 4px 4px 0 var(--deep-purple);
+  transform: rotate(-1.5deg);
+}
+
+#clear:hover {
+  background-color: var(--slime-green);
+  transform: rotate(2deg) scale(1.08);
+}
+
+#undo {
+  background-color: var(--hot-pink);
+  color: var(--eye-sear-yellow);
+  border: 3px solid var(--eye-sear-yellow);
+  box-shadow: 4px 4px 0 var(--eye-sear-yellow);
+  transform: rotate(1deg);
+}
+
+#undo:hover {
+  background-color: var(--electric-lime);
+  color: var(--screaming-orange);
+  transform: rotate(-3deg) scale(1.08);
+}
+
+tableau-viz {
+  display: block;
+  border: 8px solid var(--hot-pink);
+  border-radius: 16px;
+  outline: 4px dashed var(--electric-lime);
+  outline-offset: 6px;
+  box-shadow:
+    0 0 0 12px var(--deep-purple),
+    0 0 0 16px var(--cursed-cyan),
+    12px 12px 0 var(--screaming-orange);
+  margin: 30px auto;
+  max-width: 85vw;
+  transform: rotate(-0.5deg);
+  background: white;
 }
